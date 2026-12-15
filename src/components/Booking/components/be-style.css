@@ -1,0 +1,48 @@
+#be-booking-form {
+    width: 100%;
+    max-width: 1150px;
+    margin: 10px auto;
+    padding: 0 5px;
+}
+
+#tl-booking-cart {
+    z-index: 1 !important;
+}
+
+.be-page {
+    height: 30vh !important;
+    min-height: 450px !important;
+}
+
+#block-search,
+#block-search * {
+    box-sizing: border-box;
+}
+
+#block-search {
+    position: relative;
+    z-index: 2;
+    margin: -200px auto 130px auto;
+    max-width: 1140px;
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.47);
+    backdrop-filter: blur(10.3px);
+}
+
+.be-container {
+    padding: 0 30px;
+}
+
+body:has(#be-booking-form) .to-top-arrow,
+body:has(#be-booking-form) .social-icons {
+    display: none !important;
+}
+
+@media screen and (max-width: 1170px) {
+    #block-search {
+        background: #93b2be;
+        margin: 0 auto 20px auto;
+        border: none;
+        backdrop-filter: none;
+    }
+}

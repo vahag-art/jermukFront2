@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mosellearmenia.com"
+        }
+      ],
+      "destination": "https://www.mosellearmenia.com/:path*",
+      "permanent": true
+    }
+  ]
+}

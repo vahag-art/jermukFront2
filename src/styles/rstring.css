@@ -1,0 +1,14 @@
+    div.mrq {
+        font-size: 16px;
+        animation: marquee 15s infinite linear;
+        font-size: sans-serif;
+    }
+
+    @keyframes marquee {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-50%);
+        }
+    }
